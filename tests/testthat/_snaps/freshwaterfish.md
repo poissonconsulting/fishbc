@@ -332,24 +332,24 @@
       161 Petromyzontiformes Petromyzontidae Lampetra      sp               <NA>      
           Species2     Extant Native Marine Yellow Blue  Red   CDCode      ABCode 
           <chr>        <lgl>  <lgl>  <lgl>  <lgl>  <lgl> <lgl> <chr>       <chr>  
-        1 <NA>         TRUE   TRUE   TRUE   TRUE   TRUE  TRUE  <NA>        ARCH   
-        2 <NA>         TRUE   TRUE   TRUE   TRUE   TRUE  TRUE  <NA>        ARLM   
-        3 <NA>         TRUE   TRUE   TRUE   FALSE  TRUE  TRUE  <NA>        CRTR   
+        1 <NA>         TRUE   TRUE   TRUE   TRUE   TRUE  TRUE  <NA>        <NA>   
+        2 <NA>         TRUE   TRUE   TRUE   TRUE   TRUE  TRUE  <NA>        <NA>   
+        3 <NA>         TRUE   TRUE   TRUE   FALSE  TRUE  TRUE  <NA>        <NA>   
         4 <NA>         TRUE   TRUE   TRUE   FALSE  TRUE  FALSE F-ACME      <NA>   
         5 <NA>         TRUE   TRUE   TRUE   FALSE  FALSE TRUE  F-ACTR      <NA>   
         6 <NA>         TRUE   FALSE  TRUE   FALSE  FALSE FALSE F-ALSA      <NA>   
-        7 <NA>         TRUE   TRUE   FALSE  TRUE   TRUE  TRUE  <NA>        DPSC   
+        7 <NA>         TRUE   TRUE   FALSE  TRUE   TRUE  TRUE  <NA>        FAMCATO
         8 <NA>         TRUE   TRUE   FALSE  TRUE   FALSE FALSE F-CACT      LNSC   
         9 <NA>         TRUE   TRUE   FALSE  TRUE   FALSE FALSE F-CACM      WHSC   
        10 <NA>         TRUE   TRUE   FALSE  TRUE   FALSE FALSE F-CAMA      LRSC   
        11 <NA>         TRUE   TRUE   FALSE  FALSE  TRUE  FALSE F-CAPL      MNSC   
        12 <NA>         TRUE   TRUE   FALSE  FALSE  FALSE TRUE  F-CASP-04   <NA>   
        13 <NA>         TRUE   TRUE   FALSE  TRUE   FALSE FALSE F-CACO      <NA>   
-       14 <NA>         TRUE   FALSE  FALSE  FALSE  FALSE FALSE <NA>        FAMCATO
+       14 <NA>         TRUE   FALSE  FALSE  FALSE  FALSE FALSE <NA>        <NA>   
        15 <NA>         TRUE   TRUE   FALSE  TRUE   TRUE  FALSE <NA>        FAMCYPR
        16 <NA>         TRUE   TRUE   FALSE  TRUE   FALSE TRUE  <NA>        <NA>   
        17 <NA>         TRUE   TRUE   FALSE  TRUE   TRUE  TRUE  <NA>        <NA>   
-       18 <NA>         TRUE   TRUE   FALSE  TRUE   FALSE TRUE  <NA>        SPLA   
+       18 <NA>         TRUE   TRUE   FALSE  TRUE   FALSE TRUE  <NA>        <NA>   
        19 <NA>         TRUE   FALSE  FALSE  FALSE  FALSE FALSE F-CAAU      GOFS   
        20 <NA>         TRUE   TRUE   FALSE  TRUE   FALSE FALSE F-CHEO      NRDC   
        21 neogaeus     TRUE   TRUE   FALSE  FALSE  FALSE TRUE  F-CHEOxCHNE NFDC   
@@ -359,7 +359,7 @@
        25 <NA>         TRUE   TRUE   FALSE  TRUE   FALSE FALSE F-ACAL      <NA>   
        26 <NA>         TRUE   TRUE   FALSE  FALSE  FALSE TRUE  F-NOHU      SPSH   
        27 <NA>         TRUE   TRUE   FALSE  FALSE  FALSE FALSE F-HYHA      BRMN   
-       28 nachtriebi   TRUE   TRUE   FALSE  TRUE   FALSE FALSE <NA>        <NA>   
+       28 nachtriebi   TRUE   TRUE   FALSE  TRUE   FALSE FALSE <NA>        PRDC   
        29 <NA>         TRUE   TRUE   FALSE  TRUE   FALSE FALSE F-MYCA      PMCH   
        30 <NA>         TRUE   TRUE   FALSE  FALSE  FALSE FALSE F-NOAT      EMSH   
        31 <NA>         TRUE   FALSE  FALSE  FALSE  FALSE FALSE F-PIPR      FTMN   
@@ -372,7 +372,7 @@
        38 <NA>         TRUE   TRUE   FALSE  FALSE  FALSE TRUE  F-RHUM      <NA>   
        39 <NA>         TRUE   TRUE   FALSE  TRUE   FALSE FALSE F-RIBA      RDSH   
        40 <NA>         TRUE   FALSE  FALSE  FALSE  FALSE FALSE F-TITI      <NA>   
-       41 <NA>         TRUE   FALSE  FALSE  FALSE  FALSE FALSE <NA>        <NA>   
+       41 <NA>         TRUE   FALSE  FALSE  FALSE  FALSE FALSE <NA>        WEMO   
        42 <NA>         TRUE   TRUE   FALSE  TRUE   FALSE FALSE F-ESLU      NRPK   
        43 masquinongy  TRUE   TRUE   FALSE  TRUE   FALSE FALSE <NA>        <NA>   
        44 <NA>         TRUE   TRUE   FALSE  TRUE   FALSE TRUE  F-LOLO      BURB   
@@ -420,7 +420,7 @@
        86 <NA>         TRUE   TRUE   TRUE   TRUE   FALSE FALSE <NA>        <NA>   
        87 <NA>         TRUE   TRUE   TRUE   TRUE   TRUE  TRUE  <NA>        <NA>   
        88 <NA>         TRUE   TRUE   TRUE   TRUE   TRUE  TRUE  <NA>        <NA>   
-       89 <NA>         TRUE   TRUE   TRUE   FALSE  FALSE TRUE  F-COAR      <NA>   
+       89 <NA>         TRUE   TRUE   TRUE   FALSE  FALSE TRUE  F-COAR      CISC   
        90 <NA>         TRUE   TRUE   TRUE   FALSE  FALSE TRUE  F-COAU      <NA>   
        91 <NA>         TRUE   TRUE   FALSE  TRUE   FALSE FALSE F-COCL      LKWH   
        92 <NA>         TRUE   TRUE   TRUE   FALSE  FALSE FALSE <NA>        <NA>   
@@ -431,17 +431,17 @@
        97 <NA>         TRUE   TRUE   TRUE   TRUE   FALSE FALSE <NA>        <NA>   
        98 <NA>         TRUE   TRUE   TRUE   FALSE  FALSE FALSE F-ONCL      CTTR   
        99 <NA>         TRUE   TRUE   FALSE  FALSE  FALSE FALSE F-ONCL      CTTR   
-      100 mykiss       TRUE   TRUE   TRUE   FALSE  FALSE FALSE <NA>        <NA>   
+      100 mykiss       TRUE   TRUE   TRUE   FALSE  FALSE FALSE <NA>        CRTR   
       101 <NA>         TRUE   TRUE   TRUE   FALSE  TRUE  FALSE F-ONCL-CL   <NA>   
       102 <NA>         TRUE   TRUE   FALSE  FALSE  TRUE  FALSE F-ONCL-LE   WSCT   
       103 <NA>         TRUE   TRUE   TRUE   TRUE   FALSE FALSE F-ONGO      <NA>   
       104 <NA>         TRUE   TRUE   TRUE   TRUE   FALSE FALSE F-ONKE      <NA>   
       105 <NA>         TRUE   TRUE   TRUE   TRUE   FALSE FALSE F-ONKI      CHSL   
-      106 <NA>         TRUE   TRUE   FALSE  TRUE   FALSE FALSE F-ONMY      GLTR   
+      106 <NA>         TRUE   TRUE   FALSE  TRUE   FALSE FALSE F-ONMY      RNTR   
       107 <NA>         TRUE   TRUE   TRUE   TRUE   FALSE TRUE  F-ONMY      RNTR   
       108 <NA>         TRUE   TRUE   TRUE   TRUE   FALSE TRUE  F-ONMY      <NA>   
       109 <NA>         TRUE   TRUE   TRUE   TRUE   FALSE TRUE  F-ONMY      <NA>   
-      110 <NA>         TRUE   FALSE  FALSE  FALSE  FALSE FALSE F-ONMY      <NA>   
+      110 <NA>         TRUE   FALSE  FALSE  FALSE  FALSE FALSE F-ONMY      GLTR   
       111 <NA>         TRUE   TRUE   FALSE  FALSE  FALSE FALSE F-ONNE      KOKA   
       112 <NA>         TRUE   TRUE   TRUE   TRUE   FALSE FALSE F-ONNE      <NA>   
       113 <NA>         TRUE   TRUE   TRUE   TRUE   FALSE FALSE F-ONTS      <NA>   
@@ -454,12 +454,12 @@
       120 <NA>         TRUE   FALSE  TRUE   FALSE  FALSE FALSE F-SATR      BNTR   
       121 <NA>         TRUE   FALSE  FALSE  FALSE  FALSE FALSE F-SATR      BNTR   
       122 <NA>         TRUE   TRUE   TRUE   TRUE   TRUE  FALSE <NA>        <NA>   
-      123 <NA>         TRUE   TRUE   TRUE   FALSE  FALSE FALSE <NA>        <NA>   
+      123 <NA>         TRUE   TRUE   TRUE   FALSE  FALSE FALSE <NA>        ARCH   
       124 <NA>         TRUE   TRUE   TRUE   FALSE  TRUE  FALSE F-SACO      BLTR   
       125 <NA>         TRUE   TRUE   FALSE  FALSE  TRUE  FALSE F-SACO      BLTR   
       126 <NA>         TRUE   FALSE  TRUE   FALSE  FALSE FALSE F-SAFO      BKTR   
       127 <NA>         TRUE   FALSE  FALSE  FALSE  FALSE FALSE F-SAFO      BKTR   
-      128 namaycush    TRUE   FALSE  FALSE  FALSE  FALSE FALSE <NA>        <NA>   
+      128 namaycush    TRUE   FALSE  FALSE  FALSE  FALSE FALSE <NA>        SPLA   
       129 <NA>         TRUE   TRUE   TRUE   TRUE   FALSE FALSE F-SAMA      DLVR   
       130 <NA>         TRUE   TRUE   FALSE  TRUE   FALSE FALSE F-SAMA      DLVR   
       131 confluentus  TRUE   TRUE   TRUE   TRUE   FALSE FALSE <NA>        <NA>   
@@ -481,7 +481,7 @@
       147 <NA>         TRUE   TRUE   FALSE  TRUE   FALSE FALSE F-CORI      SPSC   
       148 <NA>         TRUE   TRUE   FALSE  FALSE  FALSE TRUE  F-COSP-04   RMSC   
       149 <NA>         TRUE   TRUE   TRUE   FALSE  FALSE FALSE F-LEAR      <NA>   
-      150 <NA>         TRUE   TRUE   FALSE  FALSE  FALSE FALSE <NA>        <NA>   
+      150 <NA>         TRUE   TRUE   FALSE  FALSE  FALSE FALSE <NA>        DPSC   
       151 <NA>         TRUE   FALSE  FALSE  FALSE  FALSE FALSE <NA>        <NA>   
       152 <NA>         TRUE   FALSE  FALSE  FALSE  FALSE FALSE F-AMME      <NA>   
       153 <NA>         TRUE   FALSE  FALSE  FALSE  FALSE FALSE F-ICNA      <NA>   
@@ -492,5 +492,5 @@
       158 <NA>         TRUE   TRUE   TRUE   TRUE   FALSE FALSE F-LAAY      <NA>   
       159 <NA>         TRUE   TRUE   FALSE  TRUE   FALSE FALSE F-LARC      <NA>   
       160 <NA>         TRUE   TRUE   FALSE  FALSE  FALSE TRUE  F-LARC-01   <NA>   
-      161 <NA>         TRUE   TRUE   TRUE   FALSE  FALSE FALSE <NA>        <NA>   
+      161 <NA>         TRUE   TRUE   TRUE   FALSE  FALSE FALSE <NA>        ARLM   
 
