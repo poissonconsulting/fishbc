@@ -51,8 +51,8 @@ fishbc::freshwaterfish
 #>  6 SH    American S… Acti… Clup… Clupe… Alosa sapidi… <NA>       <NA>     TRUE  
 #>  7 SU    Sucker (Ge… Acti… Cypr… Catos… <NA>  <NA>    <NA>       <NA>     TRUE  
 #>  8 LSU   Longnose S… Acti… Cypr… Catos… Cato… catost… <NA>       <NA>     TRUE  
-#>  9 BSU   Bridgelip … Acti… Cypr… Catos… Cato… columb… <NA>       <NA>     TRUE  
-#> 10 WSU   White Suck… Acti… Cypr… Catos… Cato… commer… <NA>       <NA>     TRUE  
+#>  9 WSU   White Suck… Acti… Cypr… Catos… Cato… commer… <NA>       <NA>     TRUE  
+#> 10 CSU   Largescale… Acti… Cypr… Catos… Cato… macroc… <NA>       <NA>     TRUE  
 #> # ℹ 151 more rows
 #> # ℹ 7 more variables: Native <lgl>, Marine <lgl>, Yellow <lgl>, Blue <lgl>,
 #> #   Red <lgl>, CDCode <chr>, ABCode <chr>
