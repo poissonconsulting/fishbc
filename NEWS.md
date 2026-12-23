@@ -1,5 +1,12 @@
 <!-- NEWS.md is maintained by https://fledge.cynkra.com, contributors should not edit this file -->
 
+# fishbc 0.2.2.9004 (2026-12-23)
+
+- Merge pull request #58 from poissonconsulting/freshwaterfish-abcode.
+
+  Freshwaterfish wrong AB codes
+
+
 # fishbc 0.2.2.9003 (2026-11-11)
 
 ## Features
