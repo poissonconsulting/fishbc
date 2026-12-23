@@ -1,5 +1,13 @@
 # Changelog
 
+## fishbc 0.2.2.9004 (2026-12-23)
+
+- Merge pull request
+  [\#58](https://github.com/poissonconsulting/fishbc/issues/58) from
+  poissonconsulting/freshwaterfish-abcode.
+
+  Freshwaterfish wrong AB codes
+
 ## fishbc 0.2.2.9003 (2026-11-11)
 
 ### Features
